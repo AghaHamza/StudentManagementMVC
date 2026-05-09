@@ -1,0 +1,99 @@
+﻿@model MyFirstMVC.Models.Student
+
+@{
+    ViewData["Title"] = "Student Details";
+}
+
+<div class="container mt-4">
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h2>👤 Student Details</h2>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <dl class="row">
+                        <dt class="col-sm-4">ID:</dt>
+                        <dd class="col-sm-8">@Model.Id</dd>
+
+                        <dt class="col-sm-4">Name:</dt>
+                        <dd class="col-sm-8">
+                            <strong>@Model.Name</strong>
+                        </dd>
+
+                        <dt class="col-sm-4">Marks:</dt>
+                        <dd class="col-sm-8">
+                            <span class="badge bg-info fs-5">@Model.Marks / 100</span>
+                        </dd>
+
+                        <dt class="col-sm-4">City:</dt>
+                        <dd class="col-sm-8">
+                            <span class="badge bg-secondary">@Model.City</span>
+                        </dd>
+
+                        <dt class="col-sm-4">Status:</dt>
+                        <dd class="col-sm-8">
+                            @if (Model.Status == "Passed")
+                            {
+                                <span class="badge bg-success fs-5">✅ @Model.Status</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger fs-5">❌ @Model.Status</span>
+                            }
+                        </dd>
+                        <dt class="col-sm-4">Grade:</dt>
+                        <dd class="col-sm-8">
+                            <strong>@Model.Grade</strong>
+                        </dd>
+                    </dl>
+                </div>
+
+                <div class="col-md-6">
+                    <!-- Performance Chart -->
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h5>Performance</h5>
+                            <div class="progress" style="height: 30px;">
+                                <div class="progress-bar @(Model.Marks >= 50 ? "bg-success" : "bg-danger")"
+                                     role="progressbar"
+                                     style="width: @Model.Marks%;"
+                                     aria-valuenow="@Model.Marks"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100">
+                                    @Model.Marks%
+                                </div>
+                            </div>
+
+                            <div class="mt-3">
+                                @if (Model.Marks >= 80)
+                                {
+                                    <p class="text-success">🏆 Excellent Performance!</p>
+                                }
+                                else if (Model.Marks >= 50)
+                                {
+                                    <p class="text-info">👍 Good Work!</p>
+                                }
+                                else
+                                {
+                                    <p class="text-danger">📚 Needs Improvement</p>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card-footer">
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">
+                ✏️ Edit
+            </a>
+            <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">
+                🗑️ Delete
+            </a>
+            <a asp-action="Index" class="btn btn-secondary">
+                ← Back to List
+            </a>
+        </div>
+    </div>
+</div>

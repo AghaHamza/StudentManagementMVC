@@ -1,0 +1,66 @@
+﻿@model MyFirstMVC.Models.Student
+
+@{
+    ViewData["Title"] = "Add New Student";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h2>➕ Add New Student</h2>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Create" method="post">
+                        <!-- Anti-forgery token for security -->
+                        @Html.AntiForgeryToken()
+
+                        <!-- Name Field -->
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label"></label>
+                            <input asp-for="Name" class="form-control" placeholder="Enter student name" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <!-- Marks Field -->
+                        <div class="mb-3">
+                            <label asp-for="Marks" class="form-label"></label>
+                            <input asp-for="Marks" class="form-control" type="number" placeholder="Enter marks (0-100)" />
+                            <span asp-validation-for="Marks" class="text-danger"></span>
+                        </div>
+
+                        <!-- City Field -->
+                        <div class="mb-3">
+                            <label asp-for="City" class="form-label"></label>
+                            <input asp-for="City" class="form-control" placeholder="Enter city name" />
+                            <span asp-validation-for="City" class="text-danger"></span>
+                        </div>
+
+                        <!-- Note about Status -->
+                        <div class="alert alert-info">
+                            <small>
+                                <strong>Note:</strong> Status (Passed/Failed) will be automatically calculated based on marks.
+                            </small>
+                        </div>
+
+                        <!-- Submit Buttons -->
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a asp-action="Index" class="btn btn-secondary">
+                                ❌ Cancel
+                            </a>
+                            <button type="submit" class="btn btn-primary">
+                                💾 Save Student
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @* Enable client-side validation *@
+    <partial name="_ValidationScriptsPartial" />
+}

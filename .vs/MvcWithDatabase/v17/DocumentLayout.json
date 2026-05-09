@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|c:\\users\\mhc\\onedrive\\desktop\\.net\\mvc\\mvcwithdatabase\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|c:\\users\\mhc\\onedrive\\desktop\\.net\\mvc\\mvcwithdatabase\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|solutionrelative:views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|c:\\users\\mhc\\onedrive\\desktop\\.net\\mvc\\mvcwithdatabase\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|solutionrelative:controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|c:\\users\\mhc\\onedrive\\desktop\\.net\\mvc\\mvcwithdatabase\\controllers\\studentsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|solutionrelative:controllers\\studentsapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|c:\\users\\mhc\\onedrive\\desktop\\.net\\mvc\\mvcwithdatabase\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|c:\\users\\mhc\\onedrive\\desktop\\.net\\mvc\\mvcwithdatabase\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|solutionrelative:views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|c:\\users\\mhc\\onedrive\\desktop\\.net\\mvc\\mvcwithdatabase\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|solutionrelative:views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|c:\\users\\mhc\\onedrive\\desktop\\.net\\mvc\\mvcwithdatabase\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1348E1A3-9AFE-4083-BEDF-B9427E12A642}|MvcWithDatabase.csproj|solutionrelative:views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Controllers\\StudentController.cs",
+              "ViewState": "AgIAACEAAACAzMzMzAwrwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T23:34:36.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentsApiController.cs",
+              "DocumentMoniker": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Controllers\\StudentsApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentsApiController.cs",
+              "ToolTip": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Controllers\\StudentsApiController.cs",
+              "RelativeToolTip": "Controllers\\StudentsApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T09:07:42.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAABAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:31:51.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:22:38.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAFQAAAAAyMzMzMwMwG4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-26T08:18:23.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Views\\Student\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Views\\Student\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Student\\Delete.cshtml",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAmwIgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-26T08:21:35.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-26T08:21:04.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\MHC\\OneDrive\\Desktop\\.Net\\MVC\\MvcWithDatabase\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Student\\Edit.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAmwJYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-26T08:19:08.983Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

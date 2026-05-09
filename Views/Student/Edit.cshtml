@@ -1,0 +1,151 @@
+﻿@model MyFirstMVC.Models.Student
+
+@{
+    ViewData["Title"] = "Edit Student";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-warning text-dark">
+                    <h2>✏️ Edit Student</h2>
+                </div>
+                <div class="card-body">
+                    <form asp-action="Edit" method="post">
+                        <!-- Anti-forgery token -->
+                        @Html.AntiForgeryToken()
+
+                        <!-- Hidden field for ID (important!) -->
+                        <input asp-for="Id" type="hidden" />
+
+                        <!-- Student ID Display (read-only) -->
+                        <div class="mb-3">
+                            <label class="form-label">Student ID</label>
+                            <input type="text" class="form-control" value="@Model.Id" disabled />
+                            <small class="form-text text-muted">ID cannot be changed</small>
+                        </div>
+
+                        <!-- Name Field -->
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label"></label>
+                            <input asp-for="Name" class="form-control" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <!-- Marks Field -->
+                        <div class="mb-3">
+                            <label asp-for="Marks" class="form-label"></label>
+                            <input asp-for="Marks" class="form-control" type="number" />
+                            <span asp-validation-for="Marks" class="text-danger"></span>
+                        </div>
+
+                        <!-- City Field -->
+                        <div class="mb-3">
+                            <label asp-for="City" class="form-label"></label>
+                            <input asp-for="City" class="form-control" />
+                            <span asp-validation-for="City" class="text-danger"></span>
+                        </div>
+
+                        <!-- Current Status Display -->
+                        <div class="alert alert-info">
+                            <strong>Current Status:</strong>
+                            @if (Model.Marks >= 50)
+                            {
+                                <span class="badge bg-success">✅ Passed</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">❌ Failed</span>
+                            }
+                            <br />
+                            <small>Status will update automatically based on marks.</small>
+                        </div>
+
+                        <!-- Submit Buttons -->
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a asp-action="Index" class="btn btn-secondary">
+                                ❌ Cancel
+                            </a>
+                            <a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-info">
+                                👁️ View Details
+                            </a>
+                            <button type="submit" class="btn btn-warning">
+                                💾 Update Student
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+```
+
+---
+
+## ▶️ Step 3: Test the Edit Functionality
+
+1. **Run your application** (F5)
+2. Go to **Students** page
+3. Click **"✏️ Edit"** button on any student
+4. You should see the form **pre-filled** with that student's data
+5. Change some values:
+```
+   Name: Ali → Ali Khan
+   Marks: 85 → 90
+```
+6. Click **"💾 Update Student"**
+7. You should see the success message and updated data in the list!
+
+---
+
+## 🔍 Understanding the Flow:
+
+### When User Clicks "Edit":
+```
+1. User clicks "Edit" button for student ID 2
+        ↓
+2. Browser requests: GET /Student/Edit/2
+        ↓
+3. Routes to: StudentController.Edit(int id)
+   id = 2
+        ↓
+4. Controller finds student with ID 2:
+   var student = students.FirstOrDefault(s => s.Id == 2);
+        ↓
+5. Controller sends student to view:
+   return View(student);  // Sara's data
+        ↓
+6. View displays form PRE-FILLED with Sara's data
+```
+
+---
+
+### When User Submits the Edit Form:
+```
+1. User changes data and clicks "Update"
+        ↓
+2. Browser sends: POST /Student/Edit/2
+   With form data: { Id: 2, Name: "Sara Ahmed", Marks: 95, City: "Islamabad" }
+        ↓
+3. Routes to: StudentController.Edit(int id, Student student)
+   id = 2
+   student = { Id: 2, Name: "Sara Ahmed", Marks: 95, City: "Islamabad" }
+        ↓
+4. Controller validates:
+   - Is id matching? (2 == 2) ✅
+   - Is ModelState valid? ✅
+        ↓
+5. Controller finds original student and updates:
+   existingStudent.Name = student.Name;   // "Sara Ahmed"
+   existingStudent.Marks = student.Marks; // 95
+   existingStudent.City = student.City;   // "Islamabad"
+        ↓
+6. Sets success message and redirects:
+   TempData["SuccessMessage"] = "Updated!";
+   return RedirectToAction("Index");
